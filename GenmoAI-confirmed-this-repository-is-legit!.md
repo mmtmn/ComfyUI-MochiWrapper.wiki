@@ -1,2 +1,0 @@
-![image](https://github.com/user-attachments/assets/ee0ebef0-6313-4eb7-8456-a261dba91f16)
-For those skeptics out there, always on the look out for cyber security attacks in open source repositories, you can check out the official GenmoAI repository issue that talked about how legit this repository is: https://github.com/genmoai/models/issues/17
